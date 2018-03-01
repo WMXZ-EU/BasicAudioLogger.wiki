@@ -14,6 +14,7 @@ The I2S_32 mode is a special interface for an improved acquisition of 24 bit MEM
 - variable sampling frequency
 - scheduled acquisition
 - audio-triggered archiving
+- single file / event archiving
 
 ## The _BasicAudioLogger_ uses
 * Audio library from PJRC
